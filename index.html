@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedChain — Hospital Blockchain System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">⬡</div>
+        <div class="brand-text">
+          <span class="brand-name">MedChain</span>
+          <span class="brand-sub">Hospital Blockchain</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-page="dashboard">
+          <span class="nav-icon">◈</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="nav-item" data-page="blockchain">
+          <span class="nav-icon">⬡</span>
+          <span>Blockchain Explorer</span>
+        </a>
+        <a href="#" class="nav-item" data-page="patients">
+          <span class="nav-icon">✦</span>
+          <span>Data Pasien</span>
+        </a>
+        <a href="#" class="nav-item" data-page="wallet">
+          <span class="nav-icon">◇</span>
+          <span>Wallet MED</span>
+        </a>
+        <a href="#" class="nav-item" data-page="contracts">
+          <span class="nav-icon">⊕</span>
+          <span>Smart Contract</span>
+        </a>
+        <a href="#" class="nav-item" data-page="add-patient">
+          <span class="nav-icon">+</span>
+          <span>Tambah Pasien</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="chain-status">
+          <span class="status-dot" id="chain-dot"></span>
+          <span id="chain-status-text">Validating…</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <div id="page-dashboard" class="page active"></div>
+      <div id="page-blockchain" class="page"></div>
+      <div id="page-patients" class="page"></div>
+      <div id="page-wallet" class="page"></div>
+      <div id="page-contracts" class="page"></div>
+      <div id="page-add-patient" class="page"></div>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast-container"></div>
+
+  <!-- Modal -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal-box">
+      <button id="modal-close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

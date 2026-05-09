@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    /* Ignore TypeScript 6.0 deprecations */
+    "ignoreDeprecations": "6.0",
+    /* Basic Options */
+    "target": "ES6",                          /* Support browser modern */
+    "module": "Node16",                      /* Menggunakan sistem modul modern */
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], /* Library wajib untuk manipulasi HTML & JS modern */
+    "allowJs": true,                         /* Izinkan file JS jika ada */
+    "checkJs": false,
+    
+    /* Output Options */
+    "outDir": "./dist",                      /* Hasil compile ditaruh di folder dist (opsional) */
+    "rootDir": "./src",                      /* Sumber file TS kamu */
+    "removeComments": true,                  /* Biar file hasil compile lebih ringan */
+    
+    /* Strict Checks */
+    "strict": true,                          /* Wajib aktif untuk coding yang aman */
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    
+    /* Module Resolution */
+    "moduleResolution": "node16",
+    "esModuleInterop": true,                 /* Support import dari library CommonJS */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]                       /* Biar bisa import pakai @/blockchain/.. */
+    }
+  },
+  "include": ["src/**/*"],                   /* Semua file di dalam src akan di-compile */
+  "exclude": ["node_modules"]
+}

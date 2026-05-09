@@ -1,0 +1,19 @@
+{
+  "name": "hospichain",
+  "version": "1.0.0",
+  "description": "Sistem blockchain rumah sakit berbasis TypeScript dengan mata uang **MED (MedCoin)**.",
+  "main": "app.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.11"
+  }
+}
